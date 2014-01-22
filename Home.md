@@ -8,7 +8,7 @@ LogExec has been implemented using the Common.Logging abstraction library so tha
 **Following is a sample usage of LogExec:**
 ```
 // Enclose the code you want to find the execution time for in a using block.
-using (new ExecutionTimeLogger("Console Sample"))
+using (new ExecutionTimeLogger("Useful work"))
 {
   // Do some useful work.
 
