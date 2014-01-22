@@ -1,6 +1,6 @@
 Welcome to the LogExec wiki!
 
-# Introduction
+## Introduction
 LogExec is a utility for logging the execution time for units/blocks of code. Often times while optimizing code for performance we need to know what is the execution time for blocks of code. LogExec can be very easily used to print the execution time for blocks of code. It abstracts all the boilerplate code of starting and stopping timers, calculating the time and logging the same.
 
 LogExec has been implemented using the Common.Logging abstraction library so that it is not tied to any specific logging provider.
