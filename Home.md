@@ -30,6 +30,9 @@ INFO 2014-01-13 20:09:52,918 thread:9 1678ms LogExec.ExecutionTimeLogger => Exec
 ## Getting Started
 Visit [Getting Started](./Getting-Started) on information about referencing LogExec from the [LogExec Nuget package](https://www.nuget.org/packages/LogExec/), adding a logging provider and the basic usage of LogExec.
 
+## Reference
+Read the reference of the `LogExec.ExecutionTimeLogger class` on the [Reference page](./Reference).
+
 ## Customizing Log Messages
 If you want to override the messages that are written to your log files then please refer the [Customizing Log Messages](./Customizing-Log-Messages) page.
 
