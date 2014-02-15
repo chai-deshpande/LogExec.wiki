@@ -33,4 +33,4 @@ Visit [Getting Started](./Getting-Started) on information about referencing LogE
 ## Customizing Log Messages
 If you want to override the messages that are written to your log files then please refer the [Customizing Log Messages](./Customizing-Log-Messages) page.
 
-[Back to wiki Home page](./Home)
+[Back to Home page](./Home)
