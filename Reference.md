@@ -20,4 +20,4 @@ Name | Description
 [Resume](.Methods-ExecutionTimeLogger) | Resumes the paused LogExec timer.
 
 
-
+[Back to Home](./Home)
