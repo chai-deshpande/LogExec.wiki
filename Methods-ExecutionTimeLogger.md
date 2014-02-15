@@ -33,3 +33,5 @@ Resumes the paused LogExec timer if it is already paused.
 
 **Parameters** _(None)_
 
+
+[Back to Reference](./Reference)
