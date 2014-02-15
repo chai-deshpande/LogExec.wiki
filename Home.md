@@ -27,5 +27,10 @@ using (new ExecutionTimeLogger("Useful work"))
 INFO 2014-01-13 20:09:52,918 thread:9 1678ms LogExec.ExecutionTimeLogger => Execution time for [Console Sample]: [1500] ms
 ```
 
-Nuget Package
-Nuget package is available at https://www.nuget.org/packages/LogExec/
+## Getting Started
+Visit [Getting Started](./Getting-Started) on information about referencing LogExec from the [LogExec Nuget package](https://www.nuget.org/packages/LogExec/), adding a logging provider and the basic usage of LogExec.
+
+## Customizing Log Messages
+If you want to override the messages that are written to your log files then please refer the [Customizing Log Messages](./Customizing-Log-Messages) page.
+
+[Back to wiki Home page](./Home)
