@@ -36,4 +36,7 @@ Read the reference of the `LogExec.ExecutionTimeLogger class` on the [Reference 
 ## Customizing Log Messages
 If you want to override the messages that are written to your log files then please refer the [Customizing Log Messages](./Customizing-Log-Messages) page.
 
+## Execution Time Thresholds
+LogExec now provides the ability to do different things based on whether the execution time crosses a particular threshold. Please refer the [Thresholds for warning, error and fatal messages](./Thresholds-for-warning,-error-and-fatal-messages) page.
+
 [Back to Home page](./Home)
