@@ -5,7 +5,12 @@ LogExec now provides the ability to specify thresholds for warning, error and fa
 **This is sample usage for specifying thresholds:**
 ```
       // Enclose the code you are interested in a using block including custom logging types
-      using (var workLogger = new ExecutionTimeLogger("Dummy Work with logging types", startImmediately: true, infoOnly: false, warnAbove: 75, errorAbove: 400, fatalAbove: 800))
+      using (var workLogger = new ExecutionTimeLogger("Dummy Work with logging types", 
+                                startImmediately: true, 
+                                infoOnly: false, 
+                                warnAbove: 75, 
+                                errorAbove: 400, 
+                                fatalAbove: 800))
       {
         // Do some useful work.
 
